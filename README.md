@@ -1,5 +1,8 @@
 # Template Jump
 
+> [!IMPORTANT]
+> **This plugin is archived and no longer maintained.** Template Jump was a workaround for a WordPress core bug that sent the admin bar's "Edit Site" link to the Site Editor's homepage instead of the template for the page you were viewing. Core has since fixed it, so "Edit Site" now takes you straight to the active template, and this plugin is no longer needed.
+
 Adds an "Edit Template" link to the WordPress admin bar that takes you directly to the Site Editor with the active block template already loaded.
 
 Solves the problem where you notice something you want to fix, drill through the dashboard to the Site Editor, and then completely forget what you were trying to change.
